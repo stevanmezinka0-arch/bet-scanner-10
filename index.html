@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827"><title>BET SCANNER 10</title>
+<link rel="manifest" href="/static/manifest.json"><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div class="brand">⚽ BET SCANNER <span>10</span></div><div class="sub">Dnevni skener fudbalskih ekipa</div></header>
+<main>
+<section class="panel intro"><div><div class="eyebrow">FILTERI · POSLEDNJIH 10 UTAKMICA</div><h1>Pronađi ekipe koje ispunjavaju sva 3 uslova</h1><p>Najmanje 2 FTS + 2 Clean Sheet + 2 GG. Uslovi se računaju odvojeno za svaku ekipu.</p></div>
+<div class="filters"><div class="pill">FTS <b>≥ 2</b></div><div class="pill">Clean Sheet <b>≥ 2</b></div><div class="pill">GG <b>≥ 2</b></div></div>
+<div class="actions"><label>Datum utakmica <input type="date" id="scanDate"></label><button id="scanBtn" onclick="scan()">Pokreni skeniranje</button></div><div id="status" class="status">Proveravam podešavanja…</div></section>
+<section class="stats" id="summary" hidden></section>
+<section class="panel"><div class="section-head"><div><div class="eyebrow">DNEVNI IZVEŠTAJ</div><h2>Ekipe koje prolaze filter</h2></div><button class="secondary" onclick="loadLatest()">Učitaj poslednji izveštaj</button></div><div id="results" class="empty">Još nema rezultata. Pokreni skeniranje.</div></section>
+<section class="note"><b>Napomena o podacima:</b> skener koristi dostupne podatke API-Football. „Sve lige” znači sve lige koje tvoj API paket pokriva. Besplatni paket ima ograničen dnevni broj zahteva, pa aplikacija može proveriti samo deo današnjih ekipa u jednom skeniranju.</section>
+</main><footer>BET SCANNER 10 · Europe/Vienna</footer>
+<script src="/static/app.js"></script>
+</body></html>
